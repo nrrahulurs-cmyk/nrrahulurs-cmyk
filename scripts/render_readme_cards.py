@@ -598,7 +598,15 @@ def main():
       'footer.svg':footer(fonts),
     }
     for i,r in enumerate(REPOS):content[f'repo-{r[0]}.svg']=repo(fonts,r,i)
-    for filename,body in content.items():(CARDS/filename).write_text(body,encoding='utf-8')
+    # Exactly 10 cards stay directly in cards/ so the existing refresh
+    # workflow (which validates and commits cards/*.svg) keeps passing;
+    # the static project/toolbox/footer cards live in cards/more/.
+    more={f'repo-{r[0]}.svg' for r in REPOS}|{'also-building.svg','toolbox.svg','footer.svg'}
+    (CARDS/'more').mkdir(parents=True,exist_ok=True)
+    for filename,body in content.items():
+        target=(CARDS/'more'/filename) if filename in more else (CARDS/filename)
+        target.write_text(body,encoding='utf-8')
+        if filename in more:(CARDS/filename).unlink(missing_ok=True)
     print(f'Rendered {len(content)} SVG cards ({"STATIC final frame" if STATIC else "animated"})')
 
 if __name__ == '__main__':main()

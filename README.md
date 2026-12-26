@@ -26,19 +26,19 @@ I'm **Rahul Urs N R**, an AI/ML undergraduate at Jyothy Institute of Technology 
 
 <img src="./cards/header-featured.svg" width="100%" alt="Featured work — six projects, shipped" />
 
-<a href="https://github.com/nrrahulurs-cmyk/Morphix"><img src="./cards/repo-morphix.svg" width="100%" alt="Featured project Morphix — local-first desktop utility for converting and editing files, built with Python" /></a>
+<a href="https://github.com/nrrahulurs-cmyk/Morphix"><img src="./cards/more/repo-morphix.svg" width="100%" alt="Featured project Morphix — local-first desktop utility for converting and editing files, built with Python" /></a>
 
-<a href="https://github.com/nrrahulurs-cmyk/civicpulse-bengaluru"><img src="./cards/repo-civicpulse.svg" width="100%" alt="Featured project CivicPulse Bengaluru — Telegram-first civic grievance governance with a 369-ward GIS explorer and advisory AI" /></a>
+<a href="https://github.com/nrrahulurs-cmyk/civicpulse-bengaluru"><img src="./cards/more/repo-civicpulse.svg" width="100%" alt="Featured project CivicPulse Bengaluru — Telegram-first civic grievance governance with a 369-ward GIS explorer and advisory AI" /></a>
 
-<a href="https://github.com/nrrahulurs-cmyk/Timora"><img src="./cards/repo-timora.svg" width="100%" alt="Featured project Timora — smart campus scheduling platform built with TypeScript" /></a>
+<a href="https://github.com/nrrahulurs-cmyk/Timora"><img src="./cards/more/repo-timora.svg" width="100%" alt="Featured project Timora — smart campus scheduling platform built with TypeScript" /></a>
 
-<a href="https://github.com/nrrahulurs-cmyk/GlitchBound"><img src="./cards/repo-glitchbound.svg" width="100%" alt="Featured project GlitchBound — cyberpunk physics-based climbing game where an energy tether ascends a corrupted megastructure" /></a>
+<a href="https://github.com/nrrahulurs-cmyk/GlitchBound"><img src="./cards/more/repo-glitchbound.svg" width="100%" alt="Featured project GlitchBound — cyberpunk physics-based climbing game where an energy tether ascends a corrupted megastructure" /></a>
 
-<a href="https://github.com/nrrahulurs-cmyk/Explanio"><img src="./cards/repo-explanio.svg" width="100%" alt="Featured project Explanio — a minimal, modern visual canvas for explaining ideas, built with Java" /></a>
+<a href="https://github.com/nrrahulurs-cmyk/Explanio"><img src="./cards/more/repo-explanio.svg" width="100%" alt="Featured project Explanio — a minimal, modern visual canvas for explaining ideas, built with Java" /></a>
 
-<a href="https://github.com/nrrahulurs-cmyk/Converio"><img src="./cards/repo-converio.svg" width="100%" alt="Featured project Converio — privacy-first offline desktop file conversion suite in Java 21 and .NET 10" /></a>
+<a href="https://github.com/nrrahulurs-cmyk/Converio"><img src="./cards/more/repo-converio.svg" width="100%" alt="Featured project Converio — privacy-first offline desktop file conversion suite in Java 21 and .NET 10" /></a>
 
-<img src="./cards/also-building.svg" width="100%" alt="Also building: NoteAi, handwritten notes typed and structured; CIIRC Admin OS, research administration connected; chitraAi, image generation with Krea 2 Turbo; and Gruha Homes, a home-finding web experience" />
+<img src="./cards/more/also-building.svg" width="100%" alt="Also building: NoteAi, handwritten notes typed and structured; CIIRC Admin OS, research administration connected; chitraAi, image generation with Krea 2 Turbo; and Gruha Homes, a home-finding web experience" />
 
 </div>
 
@@ -48,7 +48,7 @@ More projects: [NoteAi](https://github.com/nrrahulurs-cmyk/NoteAi) · [CIIRC Adm
 
 <img src="./cards/header-toolbox.svg" width="100%" alt="Toolbox — what I build with" />
 
-<img src="./cards/toolbox.svg" width="100%" alt="Toolbox — Python, TypeScript, JavaScript, Java, C#, HTML and CSS; Three.js, Next.js, .NET 10, desktop apps, GitHub Actions and GIS mapping; document AI, Hugging Face, advisory AI, AI products and applied ML" />
+<img src="./cards/more/toolbox.svg" width="100%" alt="Toolbox — Python, TypeScript, JavaScript, Java, C#, HTML and CSS; Three.js, Next.js, .NET 10, desktop apps, GitHub Actions and GIS mapping; document AI, Hugging Face, advisory AI, AI products and applied ML" />
 
 </div>
 
@@ -56,7 +56,7 @@ More projects: [NoteAi](https://github.com/nrrahulurs-cmyk/NoteAi) · [CIIRC Adm
 
 <div align="center">
 
-<a href="https://github.com/nrrahulurs-cmyk"><img src="./cards/footer.svg" width="100%" alt="Let's build something useful — Rahul Urs on GitHub, Bengaluru, India, open to collaboration and internships" /></a>
+<a href="https://github.com/nrrahulurs-cmyk"><img src="./cards/more/footer.svg" width="100%" alt="Let's build something useful — Rahul Urs on GitHub, Bengaluru, India, open to collaboration and internships" /></a>
 
 <sub>Designed in code · Animated SVG, no external image services · Updated daily via GitHub Actions</sub>
 
